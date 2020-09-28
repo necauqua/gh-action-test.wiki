@@ -9,36 +9,18 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
   - Really cool changelog autogeneration
   - coolness
   - this is 'added' entry from super-duper autolog commit
+  - Extract log action
+  - Render log action
+  - Herobrine
 ### Changed
   - this is 'changed' entry from super-duper autolog commit
+### Removed
+  - Old shitty changelog script
 
 ## [new-release] 12020-09-25
-### Added
-  - The autolog.py file
-  - Hatred
-  - Love
 ### Changed
-  - changed the action file
   - fix the action idk
-### Fixed
-  - some issue 1 idk
-  - and second one
-### Security
-  - idk, lol
 
-## [release] 12020-09-23
-### Added
-  - Added file a.txt to the repository
-  - the b.txt file
-  - some love, idk
-  - the d.txt file
-  - and c.txt file too
-### Changed
-  - The repository is new now
-  - literally nothing
-  - and one more nothing, yeah
-### Removed
-  - the .git folder of the previous repository
 
 ## [1.0] 12016-06-20
 ### Added
@@ -49,5 +31,4 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
 [Keep a Changelog]: https://keepachangelog.com/en/1.0.0/ "Keep a Changelog"
 [Holocene Calendar]: https://en.wikipedia.org/wiki/Holocene_calendar "Holocene Calendar"
 [maven naming conventions]: https://maven.apache.org/guides/mini/guide-naming-conventions.html "maven naming conventions"
-
 
