@@ -5,20 +5,22 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
 ## Unreleased
-### Added
+### Added:
   - Really cool changelog autogeneration
   - coolness
   - this is 'added' entry from super-duper autolog commit
   - Extract log action
   - Render log action
   - Herobrine
-### Changed
+  - generation of `updates.json`, yay
+### Changed:
   - this is 'changed' entry from super-duper autolog commit
-### Removed
+### Removed:
   - Old shitty changelog script
+  - Herobrine, zulul
 
-## [new-release] 12020-09-25
-### Changed
+## [v1.11-2.0.0.0] 12020-09-28
+### Changed:
   - fix the action idk
 
 
