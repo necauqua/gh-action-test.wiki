@@ -13,8 +13,11 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
   - Render log action
   - Herobrine
   - generation of `updates.json`, yay
+  - the github action
 ### Changed:
   - this is 'changed' entry from super-duper autolog commit
+### Not added:
+  - not a tagged commit yet, here to test
 ### Removed:
   - Old shitty changelog script
   - Herobrine, zulul
